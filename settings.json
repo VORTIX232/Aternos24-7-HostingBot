@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "majestic-thoroughfare.play.hosting",
+    "port": 25749,
     "version": "",
     "try-creative": false
   },
